@@ -20,4 +20,11 @@ class MathServiceTest {
 
         assertEquals(5, res);
     }
+
+    @Test
+    void restar(){
+        int res = MathService.restar(6, 3);
+
+        assertEquals(3, res);
+    }
 }
